@@ -1,0 +1,6 @@
+tensorflow-macos>=2.12
+numpy>=1.23
+matplotlib>=3.7
+pillow>=9.4
+scikit-learn>=1.2
+bing-image-downloader
